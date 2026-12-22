@@ -76,7 +76,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     category: 'ai-eval',
     categoryLabel: 'AI & Evaluation',
     role: 'Product Builder & Lead Evaluator',
-    timeframe: 'Nov 2026 · Builderr Challenge',
+    timeframe: 'Oct–Nov 2026',
     stackSummary: 'TypeScript · Node.js 22 · Offline Eval Suite · GitHub Actions',
     repoUrl: 'https://github.com/RubyGoyal/signalpost-norwegian-company-agent',
     liveUrl: 'https://signalpost-g4p5.onrender.com',
@@ -103,7 +103,7 @@ export const CASE_STUDIES: CaseStudy[] = [
         decision: 'Strict entity-matching boundaries for subsidiaries vs. holding groups',
         alternativeRejected: 'Accepting any bare brand-name social handle or group-level domain',
         rationale:
-          'Prevented cross-entity contamination (e.g., matching a regional arm or parent group account to a local entity) based directly on Builderr v5 evaluation feedback.',
+          'Prevented cross-entity contamination (e.g., matching a regional arm or parent group account to a local entity).',
       },
       {
         decision: 'Live job-opening verification before publishing',
